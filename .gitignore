@@ -18,3 +18,15 @@ env/
 # Operating system files
 .DS_Store
 Thumbs.db
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Environment and secrets
+.env
+*.log
+
+# Temporary files
+*.tmp
+
+**/.ipynb_checkpoints/
