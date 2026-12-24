@@ -25,6 +25,7 @@ Thumbs.db
 # Environment and secrets
 .env
 *.log
+.streamlit/secrets.toml
 
 # Temporary files
 *.tmp

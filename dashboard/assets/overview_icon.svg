@@ -1,0 +1,39 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <defs>
+    <linearGradient id="green" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0%" stop-color="#059669"></stop>
+      <stop offset="100%" stop-color="#4ADE80"></stop>
+    </linearGradient>
+    <linearGradient id="globe" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#34D399"></stop>
+      <stop offset="100%" stop-color="#0F766E"></stop>
+    </linearGradient>
+  </defs>
+
+  <!-- Globe -->
+  <circle cx="56" cy="52" r="35" fill="#071B1B" stroke="url(#green)" stroke-width="3"></circle>
+
+  <ellipse cx="56" cy="52" rx="16" ry="35" fill="none" stroke="#22C55E" stroke-width="1.5" opacity=".8"></ellipse>
+  <path d="M22 52 H90 M27 37 H85 M27 67 H85" fill="none" stroke="#22C55E" stroke-width="1.5" opacity=".65"></path>
+
+  <!-- Simplified continents -->
+  <path d="M35 34 L43 26 L51 29 L48 38 L42 43 L39 54
+           L32 49 L29 41 Z" fill="#4ADE80"></path>
+  <path d="M58 31 L68 27 L78 34 L74 43 L80 49
+           L72 58 L66 53 L59 44 Z" fill="#34D399"></path>
+  <path d="M62 59 L72 63 L70 76 L64 83 L58 72 Z" fill="#34D399"></path>
+
+  <!-- Orbit -->
+  <path d="M17 70 Q62 101 108 34" fill="none" stroke="url(#green)" stroke-width="3" stroke-linecap="round"></path>
+
+  <!-- Growth bars -->
+  <rect x="39" y="91" width="9" height="20" rx="2" fill="#059669"></rect>
+  <rect x="54" y="82" width="9" height="29" rx="2" fill="#10B981"></rect>
+  <rect x="69" y="72" width="9" height="39" rx="2" fill="#34D399"></rect>
+  <rect x="84" y="60" width="9" height="51" rx="2" fill="#4ADE80"></rect>
+
+  <!-- Rising arrow -->
+  <path d="M30 88 L48 76 L61 80 L91 48" fill="none" stroke="#ECFDF5" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"></path>
+  <path d="M82 48 L92 46 L94 57" fill="none" stroke="#ECFDF5" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"></path>
+</svg>

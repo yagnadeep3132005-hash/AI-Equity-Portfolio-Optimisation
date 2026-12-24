@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="none">
+  <defs>
+    <linearGradient id="pieBlue" x1="67" y1="60" x2="151" y2="167" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#38BDF8"/>
+      <stop offset=".52" stop-color="#1675E8"/>
+      <stop offset="1" stop-color="#123AAB"/>
+    </linearGradient>
+    <linearGradient id="pieCyan" x1="132" y1="58" x2="190" y2="151" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#A5F3FC"/>
+      <stop offset=".55" stop-color="#38BDF8"/>
+      <stop offset="1" stop-color="#0284C7"/>
+    </linearGradient>
+    <linearGradient id="pieLower" x1="104" y1="127" x2="169" y2="193" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#60A5FA"/>
+      <stop offset="1" stop-color="#1D4ED8"/>
+    </linearGradient>
+    <linearGradient id="bar" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#A5F3FC"/>
+      <stop offset=".38" stop-color="#38BDF8"/>
+      <stop offset="1" stop-color="#0756D5"/>
+    </linearGradient>
+    <linearGradient id="orbit" x1="37" y1="178" x2="224" y2="92" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#38BDF8"/>
+      <stop offset=".55" stop-color="#2563EB"/>
+      <stop offset="1" stop-color="#38BDF8"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0" cy="0" r="1" gradientTransform="matrix(0 116 -116 0 128 128)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#102D62" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#020817" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Solid black background for the dashboard icon. -->
+  <rect width="256" height="256" fill="#000000"/>
+  <circle cx="128" cy="128" r="124" fill="url(#glow)"/>
+
+  <!-- Three separated portfolio allocation slices. -->
+  <path d="M102.5 62.5C75.4 65.4 54.5 88.4 54.5 116.2c0 15.7 6.7 29.8 17.4 39.7l30.6-35.2V62.5Z"
+        fill="url(#pieBlue)" stroke="#60BDFB" stroke-width="2.2" stroke-linejoin="round"/>
+  <path d="M109.5 62.2v58.5l43.2 24.8c6.1-8.2 9.7-18.3 9.7-29.3 0-27.6-20.9-50.6-48.1-53.7Z"
+        fill="url(#pieCyan)" stroke="#A5F3FC" stroke-width="2.2" stroke-linejoin="round"/>
+  <path d="m147.7 151.3-43.2-24.8-30.6 35.2c9.1 8.3 21.1 13.3 34.3 13.3 16.4 0 30.9-9.4 39.5-23.7Z"
+        fill="url(#pieLower)" stroke="#7DD3FC" stroke-width="2.2" stroke-linejoin="round"/>
+
+  <!-- Ascending allocation bars. -->
+  <rect x="119" y="153" width="16" height="58" rx="4" fill="url(#bar)" stroke="#38BDF8" stroke-width="1"/>
+  <rect x="140" y="137" width="17" height="74" rx="4" fill="url(#bar)" stroke="#38BDF8" stroke-width="1"/>
+  <rect x="163" y="103" width="17" height="108" rx="4" fill="url(#bar)" stroke="#67E8F9" stroke-width="1"/>
+  <path d="M96 212.5h114" stroke="#1457B8" stroke-width="3.5" stroke-linecap="round"/>
+
+  <!-- Sweeping orbit accent around the portfolio symbol. -->
+  <path d="M60 151C37 168 31 187 42 198c18 18 76 7 129-19 46-23 72-52 60-65-8-9-29-8-54-1"
+        stroke="url(#orbit)" stroke-width="5.2" stroke-linecap="round"/>
+  <path d="M60 151C37 168 31 187 42 198c18 18 76 7 129-19 46-23 72-52 60-65"
+        stroke="#7DD3FC" stroke-opacity=".28" stroke-width="1.2" stroke-linecap="round"/>
+</svg>

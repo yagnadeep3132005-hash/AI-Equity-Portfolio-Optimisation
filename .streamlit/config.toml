@@ -1,0 +1,94 @@
+
+[client]
+showSidebarNavigation = false
+toolbarMode = "minimal"
+
+[theme]
+base = "dark"
+
+primaryColor = "#4F8CFF"
+backgroundColor = "#080D18"
+secondaryBackgroundColor = "#111B2D"
+textColor = "#F1F5FC"
+linkColor = "#27C5E8"
+borderColor = "#26354D"
+
+codeTextColor = "#DCE7F7"
+codeBackgroundColor = "#111B2D"
+
+showWidgetBorder = true
+showSidebarBorder = true
+
+baseRadius = "large"
+buttonRadius = "medium"
+
+baseFontSize = 14
+baseFontWeight = 400
+
+font = "sans-serif"
+headingFont = "sans-serif"
+codeFont = "monospace"
+
+codeFontSize = "12px"
+
+headingFontSizes = [
+    "32px",
+    "26px",
+    "21px",
+    "18px",
+    "16px",
+    "14px"
+]
+
+headingFontWeights = [
+    700,
+    700,
+    650,
+    600,
+    600,
+    500
+]
+
+linkUnderline = false
+
+redColor = "#FF647C"
+greenColor = "#20C997"
+yellowColor = "#F5B942"
+orangeColor = "#FF9559"
+blueColor = "#4F8CFF"
+violetColor = "#9B8AFB"
+grayColor = "#91A0B8"
+
+chartCategoricalColors = [
+    "#4F8CFF",
+    "#27C5E8",
+    "#20C997",
+    "#9B8AFB",
+    "#F5B942",
+    "#FF647C",
+    "#6D9EFF",
+    "#A0AEC0"
+]
+
+chartSequentialColors = [
+    "#080D18",
+    "#111B2D",
+    "#1B2C46",
+    "#29456B",
+    "#3764A0",
+    "#4F8CFF",
+    "#79A8FF",
+    "#B6D0FF",
+    "#E0EBFF"
+]
+
+dataframeBorderColor = "#26354D"
+dataframeHeaderBackgroundColor = "#17243A"
+
+[theme.sidebar]
+backgroundColor = "#0B1220"
+secondaryBackgroundColor = "#111B2D"
+textColor = "#F1F5FC"
+borderColor = "#26354D"
+primaryColor = "#4F8CFF"
+codeBackgroundColor = "#111B2D"
